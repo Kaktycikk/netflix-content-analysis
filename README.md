@@ -1,21 +1,24 @@
-# Netflix Content EDA
+# Анализ контента Netflix (EDA)
 
-This project contains an exploratory data analysis (EDA) of the Netflix content dataset.
+В данном проекте проведён разведочный анализ данных (EDA) датасета с контентом Netflix.
 
-## Objectives
-- Analyze distribution of content types
-- Explore geographic production patterns
-- Study content growth over time
-- Examine ratings and genres
-- Analyze movie duration and TV show seasons
+## Цели
 
-## Tools
-- Python
-- Pandas
-- Matplotlib
+- Проанализировать распределение типов контента  
+- Изучить географию производства  
+- Посмотреть динамику добавления контента со временем  
+- Исследовать рейтинги и жанры  
+- Проанализировать длительность фильмов и количество сезонов сериалов  
 
-## Key Insights
-- Movies dominate the catalog (~70%)
-- Peak content expansion occurred between 2016–2019
-- Majority of TV shows have 1–2 seasons
-- Content is primarily targeted at adult audiences
+## Инструменты
+
+- Python  
+- Pandas  
+- Matplotlib  
+
+## Основные выводы
+
+- Фильмы составляют основную часть каталога (~70%)  
+- Пик добавления контента пришёлся на 2016–2019 годы  
+- Большинство сериалов имеют 1–2 сезона  
+- Контент в основном ориентирован на взрослую аудиторию  
